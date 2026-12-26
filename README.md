@@ -7,7 +7,7 @@ Hello, I am Yusuf Ziyrek. My goal is to be a successful software developer. I de
 
 * 🌍  I'm based in Istanbul
 * ✉️  You can contact me at [yusufziyrek1@gmail.com](mailto:yusufziyrek1@gmail.com)
-* 🚀  I'm currently working on [Z-Stock](https://ziyreksoftware.com/z-stock/)
+* 🚀  I'm currently working on [Z-Stock](https://zstock.com.tr)
 * 🧠  I'm learning Go, C#, Java and Spring Boot
 
 ### Skills
